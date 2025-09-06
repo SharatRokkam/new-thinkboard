@@ -1,0 +1,12 @@
+Created a Folder called as frontend in MERN_THINKBOARD
+
+create react(vite) project by npm create vite@latest
+
+installed react-router-dom for routing purpose.
+
+In Main.jsx, wrapped the APP component with BrowserRouter to provide the routing
+
+We will create the folders in src/components and src/pages
+
+After we will create Navbar, NoteCard and NoteForm in components folder.
+then we will create Home.jsx in pages folder....
